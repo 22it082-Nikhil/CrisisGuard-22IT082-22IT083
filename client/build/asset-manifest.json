@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/static/css/main.ee992442.css",
+    "main.js": "/static/js/main.fc0c86bb.js",
+    "static/js/453.39338a4c.chunk.js": "/static/js/453.39338a4c.chunk.js",
+    "static/media/earthquake.jpeg": "/static/media/earthquake.97dbd5e5a43f58e9c986.jpeg",
+    "static/media/strom.jpeg": "/static/media/strom.03bb7f0bc4ab20560809.jpeg",
+    "static/media/flood.jpeg": "/static/media/flood.e43cc34a3de0c904bb94.jpeg",
+    "static/media/wilfire.jpeg": "/static/media/wilfire.80cfba2933c2c8f68311.jpeg",
+    "static/media/volunteer.jpeg": "/static/media/volunteer.6f45c61ca35e567c642b.jpeg",
+    "index.html": "/index.html",
+    "main.ee992442.css.map": "/static/css/main.ee992442.css.map",
+    "main.fc0c86bb.js.map": "/static/js/main.fc0c86bb.js.map",
+    "453.39338a4c.chunk.js.map": "/static/js/453.39338a4c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ee992442.css",
+    "static/js/main.fc0c86bb.js"
+  ]
+}
